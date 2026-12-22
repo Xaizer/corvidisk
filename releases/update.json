@@ -1,6 +1,6 @@
-{
+﻿{
   "version": "1.5.3",
   "url": "https://xaizer.github.io/corvidisk/releases/CorviDisk.exe",
   "changelog": "• переименование в CorviDisk\n• автообновление через GitHub Pages\n• слежение за ростом секторов",
-  "size": 79872
+  "size": 80384
 }
