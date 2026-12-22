@@ -1,6 +1,6 @@
-{
-  "version": "1.5.3",
+﻿{
+  "version": "1.5.4",
   "url": "https://xaizer.github.io/corvidisk/releases/CorviDisk.exe",
-  "changelog": "• переименование в CorviDisk\n• автообновление через GitHub Pages\n• слежение за ростом секторов (05/C5/C6)\n• статус ВНИМ для HDD",
-  "size": 73216
+  "changelog": "v1.5.4:\n• поддержка Patriot P210 (Phison): износ 0xE8, запись 0xA4\n• поддержка Samsung HDD: температура 0xBE\n• автообновление через GitHub Pages\n• слежение за ростом секторов (05/C5/C6)\n• статус ВНИМ для HDD",
+  "size": 80896
 }
