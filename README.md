@@ -1,3 +1,4 @@
+<img width="1280" height="640" alt="corvidisk-banner-1280x640" src="https://github.com/user-attachments/assets/4e184fb5-22ab-42f9-abc6-546fe3ea97f6" />
 #  CorviDisk
 
 CorviDisk — монитор температуры и здоровья SSD, HDD и NVMe для Windows. Программа показывает SMART-данные в компактном окне и работает из трея.
